@@ -17,6 +17,7 @@
     zoxide
     gh
     vscodium
+    jmeter
     claude-code
     cisco-packet-tracer_9
     brave-origin
