@@ -10,6 +10,7 @@
     openssl
     nvd
     unzip
+    unrar
     curl
     git
     ngrok
